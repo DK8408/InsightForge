@@ -1,5 +1,5 @@
 streamlit==1.30.0  
-pandas==2.3.0
+pandas==2.2.3
 numpy==1.26.4
 matplotlib==3.8.2
 python-dotenv==1.0.1
@@ -17,7 +17,7 @@ langchain-community==0.3.18
 langchain-google-genai==2.1.12  
 langchain-text-splitters==0.3.11
 
-faiss-cpu==1.13.0
+faiss-cpu==1.12.0
 pypdf==6.4.0
 
 requests==2.32.3
