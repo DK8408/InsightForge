@@ -104,7 +104,7 @@ class General_Chat_Agent(autogen.AssistantAgent):
         self.model = model
 
     def deliver_response(self, message, memory_context="", previous_steps=[]):
-        response = self._get_groq_response(message, previous_steps)
+        response = self._get_groq_response(message, memory_context, previous_steps)
         return response
 
     def _get_groq_response(self, message, memory_context, previous_steps):
